@@ -47,3 +47,10 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 android/build/
+
+# Play Store release signing secrets (NEVER commit)
+android/key.properties
+android/app/*.jks
+*.jks
+*.keystore
+play_store_kit/
